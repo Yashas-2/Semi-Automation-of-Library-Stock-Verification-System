@@ -1,0 +1,54 @@
+QUICK INSTALLATION GUIDE
+========================
+
+STEP 1: EXTRACT FILES
+---------------------
+1. Extract all files from the distribution folder to your desired location
+2. You can place it anywhere on your computer (Desktop, Documents, etc.)
+
+STEP 2: RUN THE APPLICATION
+---------------------------
+Option A - Direct Launch:
+- Double-click "Library Stock Check.exe"
+
+Option B - Using Batch File:
+- Double-click "Run Library Stock Check.bat"
+
+STEP 3: VERIFY INSTALLATION
+---------------------------
+- The application should open with a splash screen
+- You should see "Malnad College of Engineering" and "Library Stock Check"
+- The main interface should appear after 3 seconds
+
+TROUBLESHOOTING
+---------------
+If the application doesn't start:
+
+1. Check Windows Version:
+   - Ensure you're running Windows 7 or later
+   - 64-bit Windows is required
+
+2. Antivirus Software:
+   - Some antivirus software may block the executable
+   - Add the folder to your antivirus exclusion list
+   - Or temporarily disable antivirus during first run
+
+3. File Permissions:
+   - Right-click the .exe file
+   - Select "Run as administrator"
+
+4. Missing Files:
+   - Ensure all files are in the same folder
+   - Don't move the .exe file separately
+
+5. Windows Defender:
+   - Windows Defender might flag the file as suspicious
+   - Click "More info" and then "Run anyway"
+
+SUPPORT
+-------
+If you continue to have issues:
+- Contact your IT department
+- Or contact Malnad College of Engineering Library Department
+
+The application is completely safe and contains no malicious code. 
